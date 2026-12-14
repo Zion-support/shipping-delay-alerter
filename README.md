@@ -1,5 +1,13 @@
 # Shipping Delay Alerter
 
+## Published time calculator
+
+Measure the time to compare a shipment update with the promised date. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/shipping-delay-alerter/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/shipping-delay-alerter.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/shipping-delay-alerter.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/shipping-delay-alerter.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/shipping-delay-alerter.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-shipping-delay-alerter)
+
+## Project concept
+
 > Detect shipment delays early and notify customers proactively
 
 Detect shipment delays early and notify customers proactively.
@@ -7,7 +15,7 @@ Detect shipment delays early and notify customers proactively.
 **Live:** https://ziontechgroup.com/shipping-delay-alerter/  
 **Network hub:** https://github.com/Zion-support/zion-app-network
 
-## Features
+### Proposed features
 - Carrier tracking ingestion with ETA prediction
 - Delay-risk alerts before promised dates slip
 - Automated proactive customer notifications
